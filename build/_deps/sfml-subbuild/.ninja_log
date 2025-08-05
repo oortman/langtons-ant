@@ -1,0 +1,21 @@
+# ninja log v6
+0	10	1752934194371228269	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	81348f66f200e5e9
+0	10	1752934194371228269	/home/aleco/projects/langtons-ant/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	81348f66f200e5e9
+10	16819	1752934211179193545	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	1d28be1e72deccf
+10	16819	1752934211179193545	/home/aleco/projects/langtons-ant/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	1d28be1e72deccf
+16819	16828	1752934211180193543	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update	7032ead62068d3ba
+16819	16828	1752934211180193543	/home/aleco/projects/langtons-ant/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update	7032ead62068d3ba
+16829	16838	1752934211198193506	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	e6fc1cc280f6d406
+16829	16838	1752934211198193506	/home/aleco/projects/langtons-ant/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	e6fc1cc280f6d406
+16838	16847	1752934211208193485	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	8ec1145d8fe7ed8d
+16838	16847	1752934211208193485	/home/aleco/projects/langtons-ant/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	8ec1145d8fe7ed8d
+16847	16856	1752934211217193466	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	c4fa695ae2d01114
+16847	16856	1752934211217193466	/home/aleco/projects/langtons-ant/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	c4fa695ae2d01114
+16856	16865	1752934211226193448	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	2772efe15707f2db
+16856	16865	1752934211226193448	/home/aleco/projects/langtons-ant/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	2772efe15707f2db
+16865	16875	1752934211236193427	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	1f2da4d9b8d3a8be
+16865	16875	1752934211236193427	/home/aleco/projects/langtons-ant/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	1f2da4d9b8d3a8be
+16875	16888	1752934211249193401	CMakeFiles/sfml-populate-complete	612debcbbdaf685d
+16875	16888	1752934211249193401	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	612debcbbdaf685d
+16875	16888	1752934211249193401	/home/aleco/projects/langtons-ant/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete	612debcbbdaf685d
+16875	16888	1752934211249193401	/home/aleco/projects/langtons-ant/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	612debcbbdaf685d
