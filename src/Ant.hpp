@@ -26,5 +26,5 @@ public:
 
     void turnRight();
     void turnLeft();
-    void move();
+    void move(std::size_t gridWidth, std::size_t gridHeight);
 };

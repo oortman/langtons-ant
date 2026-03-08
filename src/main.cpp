@@ -15,7 +15,7 @@ int main()
     std::size_t antStartY = gridHeight / 2;
     Simulation sim(gridWidth, gridHeight, antStartX, antStartY);
     float cellSize = 5;
-    int speedOfSim = 30; // Represents how many steps run in the Simulation each time the window is drawn
+    std::size_t speedOfSim = 30; // Represents how many steps run in the Simulation each time the window is drawn
 
     while (window.isOpen())
     {
@@ -31,6 +31,7 @@ int main()
 
         sim.step(speedOfSim);
 
+        const Grid& grid = sim.getGrid();
         for (int row = 0; row < gridWidth; row++)
         {
             for (int col = 0; col < gridHeight; col++)
@@ -38,7 +39,7 @@ int main()
                 sf::RectangleShape square({cellSize, cellSize});
                 square.setPosition({row * cellSize, col * cellSize});
 
-                if (sim.getGrid().getCellValue(row, col))
+                if (grid.getCellValue(row, col))
                 {
                     square.setFillColor(sf::Color::White);
                 }
@@ -49,6 +50,11 @@ int main()
                 window.draw(square);
             }
         }
+
+        sf::RectangleShape antSquare({cellSize, cellSize});
+        antSquare.setPosition({sim.getAnt().getX() * cellSize, sim.getAnt().getY() * cellSize});
+        antSquare.setFillColor(sf::Color::Red);
+        window.draw(antSquare);
 
         window.display();
     }

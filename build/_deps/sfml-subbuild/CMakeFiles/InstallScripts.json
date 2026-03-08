@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/home/aleco/projects/langtons-ant/build/_deps/sfml-subbuild/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

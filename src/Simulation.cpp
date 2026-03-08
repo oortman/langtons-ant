@@ -7,11 +7,12 @@ Simulation::Simulation(std::size_t width, std::size_t height,
                        Ant::Direction dir)
     : grid(width, height), ant(antX, antY, dir) {}
 
-Grid Simulation::getGrid() const
+const Grid& Simulation::getGrid() const
 {
     return grid;
 }
-Ant Simulation::getAnt() const
+
+const Ant& Simulation::getAnt() const
 {
     return ant;
 }
@@ -24,9 +25,9 @@ Ant Simulation::getAnt() const
  *  2. At a black square, turn 90° counter-clockwise,
  *     flip the color of the square, move forward one square.
  */
-void Simulation::step(int count)
+void Simulation::step(std::size_t count)
 {
-    for (int i = 0; i < count; i++)
+    for (std::size_t i = 0; i < count; i++)
     {
         if (grid.getCellValue(ant.getX(), ant.getY()))
         {
@@ -38,6 +39,6 @@ void Simulation::step(int count)
         }
 
         grid.flipCell(ant.getX(), ant.getY());
-        ant.move();
+        ant.move(grid.getWidth(), grid.getHeight());
     }
 }

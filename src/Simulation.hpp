@@ -14,8 +14,8 @@ public:
                std::size_t antX, std::size_t antY,
                Ant::Direction dir = Ant::Direction::UP);
 
-    Grid getGrid() const;
-    Ant getAnt() const;
+    const Grid& getGrid() const;
+    const Ant& getAnt() const;
 
-    void step(int count);
+    void step(std::size_t count);
 };

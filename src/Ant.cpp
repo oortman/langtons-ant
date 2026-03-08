@@ -7,10 +7,12 @@ std::size_t Ant::getX() const
 {
     return x;
 }
+
 std::size_t Ant::getY() const
 {
     return y;
 }
+
 Ant::Direction Ant::getDir() const
 {
     return dir;
@@ -36,6 +38,7 @@ void Ant::turnLeft()
         break;
     }
 }
+
 void Ant::turnRight()
 {
     switch (dir)
@@ -56,21 +59,22 @@ void Ant::turnRight()
         break;
     }
 }
-void Ant::move()
+
+void Ant::move(std::size_t gridWidth, std::size_t gridHeight)
 {
     switch (dir)
     {
     case UP:
-        y--;
+        y = (y == 0) ? gridHeight - 1 : y - 1;
         break;
     case RIGHT:
-        x++;
+        x = (x + 1) % gridWidth;
         break;
     case DOWN:
-        y++;
+        y = (y + 1) % gridHeight;
         break;
     case LEFT:
-        x--;
+        x = (x == 0) ? gridWidth - 1 : x - 1;
         break;
     default:
         break;
